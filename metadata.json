@@ -1,0 +1,6 @@
+{
+  "name": "HADI FARM - Manajemen Kandang Ayam Petelur",
+  "description": "Sistem pengelolaan pengeluaran, pendapatan, stok telur, nota transaksi, dan analisis laporan performa kandang ayam petelur HADI FARM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
